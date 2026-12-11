@@ -116,7 +116,7 @@ The [New records](.github/workflows/new-records.yml) workflow runs every day at 
 }
 ```
 
-A record created on or after 2026-10-27 is new until `doi.json` lists it. A new version of a record is a record of its own, and adding a record to the file by hand keeps it from being deposited. Older records were deposited by hand and are ignored, so they aren't in the file.
+A record created on or after 2026-10-27 is new until `doi.json` lists it. A new version of a record is a record of its own, and adding a record to the file by hand keeps it from being deposited. Older records are ignored whether or not the file lists them: the file has the ones that were deposited by hand, and the rest have no DOI.
 
 For each new record, oldest first, the workflow:
 
